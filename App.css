@@ -1,0 +1,31 @@
+
+.Calc 
+{
+  width: 320px;
+  margin: 100px auto;
+}
+
+#answer {
+  background-color: rgb(253, 253, 253);
+  padding: 10px;
+  font-size: 35px;
+  width: 295px;
+  height: 45px;
+  text-align: right;
+  border: 3px solid rgb(87, 7, 7);
+}
+
+.button {
+  background: rgb(92, 22, 22);
+  height: 80px;
+  width: 80px;
+  color: rgb(226, 212, 212);
+  font-size: 30px;
+  border: 1px solid rgb(107, 78, 78);
+  float: left
+}
+
+.button1 {
+  width: 160px;
+
+}
